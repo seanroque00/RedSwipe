@@ -18,4 +18,5 @@ A personal, swipe-style viewer for your own Reddit account, on Android and Windo
 - **Windows 10/11 (64-bit):** run the `.exe`. If Windows warns you, choose More info, then Run anyway
 
 ## Note
-An unofficial personal project, not affiliated with Reddit, RedGifs or Soundgasm.
+An unofficial personal project, not affiliated with Reddit.
+AI-made, not AI-assisted. the repository creator is not a programmer.
